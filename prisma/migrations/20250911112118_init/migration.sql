@@ -1,0 +1,8 @@
+-- AlterTable
+ALTER TABLE "public"."WeatherData" ALTER COLUMN "city" DROP NOT NULL,
+ALTER COLUMN "temperature" DROP NOT NULL,
+ALTER COLUMN "humidity" DROP NOT NULL,
+ALTER COLUMN "pressure" DROP NOT NULL,
+ALTER COLUMN "windSpeed" DROP NOT NULL,
+ALTER COLUMN "weatherDescription" DROP NOT NULL,
+ALTER COLUMN "rainfall" DROP NOT NULL;
